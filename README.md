@@ -41,4 +41,8 @@ This project analyzes **641,798+ retail sales records** across **50 stores** in 
 1. **Prevent Stock-Outs:** Prioritize replenishment for the 2,098 high-demand, low-stock store-product records to protect existing revenue.
 2. **Optimize Digital Channels:** Double down on marketing and fulfillment for non-physical channels, which already drive nearly 60% of sales.
 3. **Break the Growth Plateau:** Introduce targeted promotions or product bundles in underperforming cities outside Dubai to push annual sales beyond the 13M mark.
-4.
+
+---
+
+##Screenshots
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics.png.png
