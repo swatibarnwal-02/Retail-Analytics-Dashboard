@@ -45,4 +45,4 @@ This project analyzes **641,798+ retail sales records** across **50 stores** in 
 ---
 
 ##Screenshots
-https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics.png.png
