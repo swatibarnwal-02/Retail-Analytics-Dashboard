@@ -70,4 +70,11 @@ An interactive executive dashboard designed to deliver a unified view of multi-y
 ---
 
 ## 📸 Dashboard Preview
-https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics.png.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_1.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_2.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_3.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_4.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_5.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_6.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_7.png
+https://github.com/swatibarnwal-02/Retail-Analytics-Dashboard/blob/main/Retail_Analytics_8.png
